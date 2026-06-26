@@ -1,0 +1,1 @@
+This repository showcases beginner-level Python projects focused on learning and applying Python functions. Each project demonstrates clean code structure, reusable programming techniques, and practical problem-solving skills while building a strong foundation in Python development.
